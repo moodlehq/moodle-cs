@@ -10,6 +10,9 @@ The format of this change log follows the advice given at [Keep a CHANGELOG](htt
 - `moodle.Commenting.InlineTags` replaces moodlecheck's `phpdocsinvalidinlinetag`, `phpdocsuncurlyinlinetag`, and `phpdoccontentsinlinetag` rules, checking inline tag names, braces, URLs and structural references.
 - `moodle.Commenting.FunctionArguments` replaces moodlecheck's `functionarguments` rule, checking documented parameter counts, names and types, and rejecting empty or placeholder return types.
 
+### Changed
+- `else if` is now disallowed; `elseif` must be used instead, enforced via `PSR2.ControlStructures.ElseIfDeclaration`.
+
 ### Fixed
 - `moodle.Commenting.InlineComment`: reject triple-slash comments after closing braces while ignoring block-comment continuations.
 - `moodle.Commenting.InlineTags`: do not consume a standalone tag as the missing target of an unfinished inline tag.
