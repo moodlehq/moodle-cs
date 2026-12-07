@@ -38,9 +38,6 @@
         <!-- Moodle does not place the opening brace on a new line -->
         <exclude name="PSR2.Classes.ClassDeclaration.OpenBraceNewLine"/>
 
-        <!-- Moodle allows use of else if-->
-        <exclude name="PSR2.ControlStructures.ElseIfDeclaration.NotAllowed"/>
-
         <!-- Moodle casing rules do not allow camel case at all -->
         <exclude name="Squiz.Classes.ValidClassName.NotPascalCase"/>
         <exclude name="Squiz.Classes.ValidClassName.NotCamelCaps"/>
@@ -58,6 +55,9 @@
     <exclude name="moodle.NamingConventions.ValidVariableName.MemberNameUnderscore" phpcbf-only="true" />
     <exclude name="moodle.NamingConventions.ValidVariableName.VariableNameUnderscore" phpcbf-only="true" />
     <exclude name="moodle.NamingConventions.ValidVariableName.VariableNameLowerCase" phpcbf-only="true" />
+
+    <!-- Disallow use of "else if"; elseif must be used instead -->
+    <rule ref="PSR2.ControlStructures.ElseIfDeclaration"/>
 
     <!-- Disallow the Long Array syntax `array()` -->
     <rule ref="Generic.Arrays.DisallowLongArraySyntax">
@@ -109,7 +109,6 @@
     <rule ref="moodle.Commenting.InlineTags"/>
     <rule ref="moodle.Commenting.FunctionArguments"/>
 
-    <rule ref="Squiz.ControlStructures.ElseIfDeclaration"/>
     <rule ref="Squiz.ControlStructures.ForEachLoopDeclaration"/>
     <rule ref="Squiz.ControlStructures.ForLoopDeclaration"/>
     <rule ref="Squiz.ControlStructures.LowercaseDeclaration"/>
