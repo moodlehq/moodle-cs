@@ -6,6 +6,8 @@ This project adheres to [Semantic Versioning](https://semver.org/).
 The format of this change log follows the advice given at [Keep a CHANGELOG](https://keepachangelog.com).
 
 ## [Unreleased]
+
+## [v3.10.0] - 2026-12-11
 ### Added
 - `moodle.Commenting.InlineTags` replaces moodlecheck's `phpdocsinvalidinlinetag`, `phpdocsuncurlyinlinetag`, and `phpdoccontentsinlinetag` rules, checking inline tag names, braces, URLs and structural references.
 - `moodle.Commenting.FunctionArguments` replaces moodlecheck's `functionarguments` rule, checking documented parameter counts, names and types, and rejecting empty or placeholder return types.
